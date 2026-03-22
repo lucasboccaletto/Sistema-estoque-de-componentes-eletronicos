@@ -1,0 +1,6 @@
+bin/
+.settings/
+.classpath
+.project
+*.mv.db
+*.trace.db
